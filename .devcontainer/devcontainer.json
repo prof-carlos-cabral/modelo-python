@@ -10,11 +10,11 @@
     "ghcr.io/va-h/devcontainers-features/uv:1": {}
   },
   "containerEnv": {
-    "LANG": "pt_BR.UTF-8",
-    "LC_ALL": "pt_BR.UTF-8",
     "DO_NOT_TRACK": "1",
     "PIP_DISABLE_PIP_VERSION_CHECK": "1",
-    "PYTHONDONTWRITEBYTECODE": "1"
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "LANG": "pt_BR.UTF-8",
+    "LC_ALL": "pt_BR.UTF-8"
   },
   "customizations": {
     "vscode": {
@@ -87,10 +87,10 @@
       }
     }
   },
-  "postCreateCommand": "uv sync && mkdir -p ~/.vscode-remote/data/User ~/.vscode-server/data/User && printf '{\"locale\":\"pt-br\"}\\n' > ~/.vscode-remote/data/User/argv.json && cp ~/.vscode-remote/data/User/argv.json ~/.vscode-server/data/User/argv.json",
   "forwardPorts": [
     3000,
     8000
   ],
-  "remoteUser": "vscode"
+  "remoteUser": "vscode",
+  "onCreateCommand": "(command -v locale-gen >/dev/null || (sudo apt-get update && sudo apt-get install -y --no-install-recommends locales)) && sudo sed -i -E \"s/^# *(pt_BR\\.UTF-8)/\\1/\" /etc/locale.gen && sudo locale-gen && uv sync && mkdir -p ~/.vscode-remote/data/User ~/.vscode-server/data/User && printf '{\"locale\":\"pt-br\"}\\n' > ~/.vscode-remote/data/User/argv.json && cp ~/.vscode-remote/data/User/argv.json ~/.vscode-server/data/User/argv.json"
 }
