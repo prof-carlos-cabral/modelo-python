@@ -1,0 +1,96 @@
+{
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb",
+    "storage": "32gb"
+  },
+  "name": "Python 3.15 - Ambiente Padrao",
+  "image": "mcr.microsoft.com/devcontainers/python:3.15",
+  "features": {
+    "ghcr.io/va-h/devcontainers-features/uv:1": {}
+  },
+  "containerEnv": {
+    "LANG": "pt_BR.UTF-8",
+    "LC_ALL": "pt_BR.UTF-8",
+    "DO_NOT_TRACK": "1",
+    "PIP_DISABLE_PIP_VERSION_CHECK": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "MS-CEINTL.vscode-language-pack-pt-BR",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.debugpy",
+        "ms-python.vscode-python-envs",
+        "charliermarsh.ruff",
+        "tombi-toml.tombi",
+        "oderwat.indent-rainbow",
+        "ms-vscode.live-preview",
+        "ms-vsliveshare.vsliveshare",
+        "qwtel.sqlite-viewer",
+        "mechatroner.rainbow-csv"
+      ],
+      "settings": {
+        "telemetry.telemetryLevel": "off",
+        "telemetry.feedback.enabled": false,
+        "telemetry.editStats.enabled": false,
+        "workbench.enableExperiments": false,
+        "workbench.settings.enableNaturalLanguageSearch": false,
+        "workbench.browser.showInTitleBar": false,
+        "workbench.commandPalette.experimental.suggestCommands": true,
+        "workbench.editor.empty.hint": "hidden",
+        "workbench.secondarySideBar.defaultVisibility": "hidden",
+        "workbench.panel.showLabels": false,
+        "npm.fetchOnlinePackageInfo": false,
+        "update.showReleaseNotes": false,
+        "chat.disableAIFeatures": true,
+        "chat.agent.enabled": false,
+        "chat.checkpoints.enabled": false,
+        "chat.extensionTools.enabled": false,
+        "chat.mcp.access": "none",
+        "github.copilot.enable": {
+          "*": false
+        },
+        "security.workspace.trust.untrustedFiles": "open",
+        "grunt.autoDetect": "off",
+        "gulp.autoDetect": "off",
+        "jake.autoDetect": "off",
+        "python.experiments.enabled": false,
+        "python.useEnvironmentsExtension": true,
+        "python-envs.alwaysUseUv": true,
+        "python-envs.terminal.autoActivationType": "command",
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "terminal.integrated.gpuAcceleration": "on",
+        "terminal.integrated.enableImages": true,
+        "terminal.integrated.initialHint": false,
+        "terminal.integrated.shellIntegration.environmentReporting": true,
+        "terminal.integrated.mouseWheelZoom": true,
+        "liveshare.anonymousGuestApproval": "accept",
+        "liveshare.guestApprovalRequired": false,
+        "liveshare.increasedGuestLimit": true,
+        "liveshare.allowGuestDebugControl": false,
+        "liveshare.allowGuestTaskControl": false,
+        "liveshare.languages.allowGuestCommandControl": false,
+        "liveshare.autoShareServers": false,
+        "liveshare.autoShareTerminals": false,
+        "liveshare.shareExternalFiles": false,
+        "liveshare.codeLens": false,
+        "liveshare.comments": false,
+        "liveshare.openSharedServers": false,
+        "liveshare.populateGitCoAuthors": "never",
+        "liveshare.showVerboseNotifications": false,
+        "liveshare.diagnosticLoggingLevel": "Off",
+        "liveshare.focusBehavior": "prompt",
+        "liveshare.nameTagVisibility": "Never"
+      }
+    }
+  },
+  "postCreateCommand": "uv sync && mkdir -p ~/.vscode-remote/data/User ~/.vscode-server/data/User && printf '{\"locale\":\"pt-br\"}\\n' > ~/.vscode-remote/data/User/argv.json && cp ~/.vscode-remote/data/User/argv.json ~/.vscode-server/data/User/argv.json",
+  "forwardPorts": [
+    3000,
+    8000
+  ],
+  "remoteUser": "vscode"
+}

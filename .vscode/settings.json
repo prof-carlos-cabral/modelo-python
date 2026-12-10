@@ -1,0 +1,152 @@
+{
+  "[css]": {
+    "editor.defaultFormatter": "vscode.css-language-features"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[python]": {
+    "editor.codeActionsOnSave": {
+      "source.fixAll.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit"
+    },
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  },
+  "[toml]": {
+    "editor.defaultFormatter": "tombi-toml.tombi"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "debug.showVariableTypes": true,
+  "debugpy.debugJustMyCode": true,
+  "debugpy.showPythonInlineValues": true,
+  "diffEditor.codeLens": true,
+  "editor.accessibilitySupport": "off",
+  "editor.autoIndentOnPaste": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.fontLigatures": true,
+  "editor.fontVariations": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.insertSpaces": true,
+  "editor.minimap.autohide": "scroll",
+  "editor.mouseWheelZoom": true,
+  "editor.quickSuggestions": {
+    "comments": "on",
+    "strings": "on"
+  },
+  "editor.rulers": [
+    88
+  ],
+  "editor.scrollOnMiddleClick": true,
+  "editor.smoothScrolling": true,
+  "editor.stickyScroll.enabled": false,
+  "editor.suggest.showStatusBar": true,
+  "editor.tabSize": 4,
+  "explorer.confirmDelete": false,
+  "explorer.fileNesting.enabled": false,
+  "extensions.ignoreRecommendations": true,
+  "explorer.incrementalNaming": "smart",
+  "files.associations": {
+    "_headers": "plaintext",
+    "_redirects": "plaintext",
+    "LICENSE": "plaintext"
+  },
+  "files.autoGuessEncoding": true,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "git.addAICoAuthor": "off",
+  "chat.disableAIFeatures": true,
+  "git.autofetch": false,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "git.mergeEditor": true,
+  "indentRainbow.ignoreErrorLanguages": [
+    "markdown"
+  ],
+  "indentRainbow.indicatorStyle": "light",
+  "indentRainbow.lightIndicatorStyleLineWidth": 2,
+  "livePreview.autoRefreshPreview": "On All Changes in Editor",
+  "livePreview.notifyOnOpenLooseFile": false,
+  "livePreview.openPreviewTarget": "Embedded Preview",
+  "liveshare.autoShareServers": false,
+  "liveshare.autoShareTerminals": false,
+  "liveshare.comments": false,
+  "liveshare.openSharedServers": false,
+  "liveshare.populateGitCoAuthors": "never",
+  "liveshare.shareExternalFiles": false,
+  "liveshare.showVerboseNotifications": false,
+  "markdown.validate.enabled": true,
+  "python-envs.defaultEnvManager": "ms-python.python:venv",
+  "python-envs.defaultPackageManager": "ms-python.python:uv",
+  "python.analysis.autoFormatStrings": true,
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.completeFunctionParens": true,
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.analysis.enableTroubleshootMissingImports": true,
+  "python.analysis.generateWithTypeAnnotation": true,
+  "python.analysis.includeAliasesFromUserFiles": true,
+  "python.analysis.inlayHints.pytestParameters": true,
+  "python.createEnvironment.trigger": "off",
+  "python.languageServer": "Pylance",
+  "python.REPL.sendToNativeREPL": false,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+  "python.terminal.activateEnvironment": true,
+  "python.terminal.executeInFileDir": true,
+  "python.terminal.focusAfterLaunch": true,
+  "python.terminal.shellIntegration.enabled": true,
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.useEnvironmentsExtension": true,
+  "rainbow_csv.enable_auto_csv_lint": true,
+  "rainbow_csv.enable_tooltip": true,
+  "rainbow_csv.highlight_rows": true,
+  "ruff.fixAll": true,
+  "ruff.format.preview": false,
+  "ruff.lint.preview": false,
+  "ruff.organizeImports": true,
+  "terminal.integrated.enableVisualBell": true,
+  "terminal.integrated.fontLigatures.enabled": true,
+  "terminal.integrated.initialHint": false,
+  "terminal.integrated.middleClickBehavior": "paste",
+  "terminal.integrated.scrollback": 20000,
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.stickyScroll.enabled": false,
+  "terminal.integrated.suggest.providers": {
+    "lsp": true
+  },
+  "testing.coverageToolbarEnabled": true,
+  "testing.followRunningTest": true,
+  "window.density.layout": "compact",
+  "workbench.colorTheme": "Dark Modern",
+  "workbench.editor.tabSizing": "shrink",
+  "workbench.editorAssociations": {
+    "*.db": "sqlite-viewer.option",
+    "*.sqlite": "sqlite-viewer.option",
+    "*.sqlite3": "sqlite-viewer.option",
+    "*.svg": "imagePreview.previewEditor"
+  },
+  "workbench.iconTheme": "vscode-modern-color-icons",
+  "workbench.panel.showLabels": false,
+  "workbench.startupEditor": "readme"
+}

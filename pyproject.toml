@@ -1,0 +1,47 @@
+[project]
+name = "modelo-python"
+version = "2027.1"
+description = "Ambiente padronizado para aulas de Python 3.15"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=9.0.0"]
+
+[tool.pyright]
+pythonVersion = "3.15"
+typeCheckingMode = "standard"
+extraPaths = ["src"]
+deprecateTypingAliases = true
+disableBytesTypePromotions = true
+enableReachabilityAnalysis = true
+strictDictionaryInference = true
+strictListInference = true
+strictSetInference = true
+
+[tool.pytest.ini_options]
+addopts = ["-ra", "-q"]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py315"
+line-length = 88
+src = ["src"]
+fix = true
+show-fixes = true
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "PT"]
+
+[tool.ruff.lint.isort]
+combine-as-imports = true
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+docstring-code-format = true
+
+[tool.uv]
+package = false

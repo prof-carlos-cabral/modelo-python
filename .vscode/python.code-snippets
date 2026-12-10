@@ -1,0 +1,32 @@
+{
+  "Ponto de entrada (__main__)": {
+    "scope": "python",
+    "prefix": "main",
+    "body": [
+      "def main():",
+      "\t${1:pass}",
+      "",
+      "",
+      "if __name__ == \"__main__\":",
+      "\tmain()"
+    ],
+    "description": "Cria a função main() e o bloco if __name__ == \"__main__\""
+  },
+  "Debug rápido com f-string": {
+    "scope": "python",
+    "prefix": "dbg",
+    "body": [
+      "print(f\"{${1:variavel} = }\")"
+    ],
+    "description": "Imprime o nome e o valor da variável usando f-string (=)"
+  },
+  "Função de teste (pytest)": {
+    "scope": "python",
+    "prefix": "teste",
+    "body": [
+      "def test_${1:nome_do_teste}():",
+      "\t${2:assert True}"
+    ],
+    "description": "Cria uma função de teste compatível com pytest"
+  }
+}
